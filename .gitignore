@@ -1,19 +1,42 @@
+# Android / Gradle build outputs
 *.iml
-.gradle
-.kotlin
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+.gradle/
+.kotlin/
+/build/
+app/build/
+.build-outputs/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & IDE files
 local.properties
-.env
-debug.keystore
+/local.properties
+.idea/
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
 .android-preview/
+
+# Signing keys, keystores, and secrets (NEVER commit to GitHub)
+*.jks
+*.keystore
+*.keystore.base64
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.local
+.env.*.local
+
+# Keep Gradle Wrapper JAR tracked
+!gradle/wrapper/gradle-wrapper.jar
+
+# APK / AAB artifacts generated locally
+*.apk
+*.aab
+*.ap_
+*.dex
