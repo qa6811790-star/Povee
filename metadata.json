@@ -1,0 +1,6 @@
+{
+  "name": "PolyForge Power Engine",
+  "description": "Real-time Android performance monitoring, thermal protection, and secure two-way AIDL optimization companion for POLYFORGE 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

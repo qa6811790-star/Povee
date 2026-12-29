@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">PolyForge Power</string>
+    <string name="app_full_title">POLYFORGE POWER ENGINE</string>
+    <string name="app_subtitle">Performance &amp; Thermal Companion for POLYFORGE 3D</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">Overview</string>
+    <string name="nav_workload">Workload</string>
+    <string name="nav_modes">Modes</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_link">Link</string>
+
+    <!-- Connection States -->
+    <string name="state_connected">CONNECTED</string>
+    <string name="state_connecting">CONNECTING</string>
+    <string name="state_disconnected">DISCONNECTED</string>
+    <string name="state_reconnecting">RECONNECTING</string>
+    <string name="state_error">CONNECTION ERROR</string>
+
+    <!-- Actions -->
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_reconnect">Reconnect</string>
+    <string name="action_discover">Discover Peer</string>
+    <string name="action_trim_cache">Trim App Cache</string>
+    <string name="action_probe_hardware">Refresh Probe</string>
+    <string name="action_export_report">Export Report</string>
+    <string name="action_clear_logs">Clear Logs</string>
+    <string name="action_copy_fingerprint">Copy Fingerprint</string>
+    <string name="action_save_trust_policy">Save Trust Policy</string>
+    <string name="action_apply_mode">Apply Mode</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_connection_indicator">Connection status indicator</string>
+    <string name="cd_hero_banner">PolyForge wireframe header background</string>
+    <string name="cd_gpu_icon">GPU hardware status</string>
+    <string name="cd_cpu_icon">CPU hardware status</string>
+    <string name="cd_ram_icon">RAM memory status</string>
+    <string name="cd_battery_icon">Battery status</string>
+    <string name="cd_thermal_icon">Thermal status</string>
+    <string name="cd_security_icon">Security verification status</string>
+    <string name="cd_refresh_hardware">Refresh hardware probe</string>
+    <string name="cd_export_diagnostics">Export diagnostic report</string>
+    <string name="cd_copy_sha256">Copy SHA-256 fingerprint</string>
+
+    <!-- Sections & Messages -->
+    <string name="section_live_telemetry">LIVE DEVICE TELEMETRY</string>
+    <string name="section_trend_chart">LIVE TELEMETRY STREAM</string>
+    <string name="section_quick_modes">PERFORMANCE PROFILES</string>
+    <string name="section_polyforge_workload">POLYFORGE 3D WORKLOAD</string>
+    <string name="section_api_capabilities">DEVICE API AVAILABILITY</string>
+    <string name="section_peer_identity">PEER IDENTITY &amp; SECURITY</string>
+    <string name="section_trust_policy">TRUSTED PEER POLICY</string>
+    <string name="section_local_fingerprint">THIS APP SIGNING IDENTITY</string>
+    <string name="section_diagnostic_events">DIAGNOSTIC &amp; CRASH EVENTS</string>
+    <string name="section_optimization_history">OPTIMIZATION AUDIT LOG</string>
+    <string name="section_safe_controls">SAFE APP-LEVEL CONTROLS</string>
+    <string name="section_integration_guide">SEPARATE APK INTEGRATION</string>
+
+    <string name="msg_awaiting_polyforge">Awaiting live connection to the separate POLYFORGE 3D APK over authenticated Binder/AIDL. Workload metrics are never fabricated while disconnected.</string>
+    <string name="msg_no_diagnostics">No diagnostic or crash events recorded yet. Events reported by POLYFORGE 3D and local Power Engine monitors appear here in real time.</string>
+    <string name="msg_no_optimization_logs">No optimization profile changes logged yet.</string>
+    <string name="msg_crash_disclaimer">Note: External companion apps can only inspect crash, OOM, mesh, import, renderer, and texture reports explicitly sent by POLYFORGE 3D over IPC. Uncaught native crashes terminating the process before IPC delivery cannot be captured externally.</string>
+    <string name="msg_no_root_disclaimer">Uses only safe, public Android APIs and app-level optimization directives. Never performs root operations, hidden API hacks, or forced CPU/GPU overclocking.</string>
+    <string name="msg_fingerprint_copied">SHA-256 signing fingerprint copied to clipboard.</string>
+    <string name="msg_cache_trimmed">Power Engine in-memory buffers trimmed and runtime GC hint issued.</string>
+    <string name="msg_trust_saved">Trusted peer policy saved. Reconnect to verify peer identity.</string>
+    <string name="msg_invalid_fingerprint">Enter a valid 64-character hex SHA-256 fingerprint (colons allowed) or leave blank to require manual pin before connecting.</string>
+    <string name="msg_invalid_package">Enter a valid Android package name (e.g. com.polyforge.studio3d).</string>
+</resources>

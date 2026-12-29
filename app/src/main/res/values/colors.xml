@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_void">#FF060A14</color>
+    <color name="navy_surface">#FF0C1324</color>
+    <color name="navy_elevated">#FF121C34</color>
+    <color name="cyan_primary">#FF00E5FF</color>
+    <color name="indigo_secondary">#FF7C5CFF</color>
+    <color name="mint_ok">#FF1DE9B6</color>
+    <color name="amber_warn">#FFFFB74D</color>
+    <color name="coral_error">#FFFF5252</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
